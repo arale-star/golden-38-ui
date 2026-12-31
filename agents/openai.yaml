@@ -1,0 +1,14 @@
+interface:
+  display_name: Golden 38 UI
+  short_description: Build a four-colour UI palette from one brand colour
+  default_prompt: Use $golden-38-ui to turn my brand colour into a four-colour UI
+    theme and check the button and text contrast.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
